@@ -411,4 +411,3 @@ kubectl rollout status deployment/backend -n food-ordering
 | Grafana Dashboard (4 Panels) | **Food Ordering Application Performance** showing request rate, P95 latency >1s spike, 5xx rate spike, and Pod Ready cards | [04-grafana-dashboard.png](screenshots/04-grafana-dashboard.png) |
 | Grafana Alert Rule | Provisioned **High P95 HTTP Response Latency** rule (`30s` interval, `ok` health) | [05-grafana-alert-rule.png](screenshots/05-grafana-alert-rule.png) |
 
-
